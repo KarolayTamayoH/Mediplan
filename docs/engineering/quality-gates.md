@@ -1,0 +1,3 @@
+# Quality gates
+
+Foundation requiere trazabilidad, docs consistentes, manifiestos sanos y revisión independiente. Para bootstrap, proponer Gradle Wrapper fijado, CI con GitHub Actions y permisos mínimos. Fijar a SHA las acciones externas. PR: build, JVM, Lint, límites, secretos y dependencias. Emulador programado, artefactos breves y matrices físicas para alarmas. Vulnerabilidades altas y críticas requieren resolución o excepción explícita H00 con mitigación. Aplicar protección de ramas según plan y documentar revisión manual si falta enforcement. Ninguna firma o secreto de publicación se carga en PR. Mantener el presupuesto de runner dentro de la cuota aprobada.
