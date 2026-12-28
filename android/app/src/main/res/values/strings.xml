@@ -27,10 +27,8 @@
     <string name="manual_review_presentation">Presentación o concentración: %1$s</string>
     <string name="manual_preview_title">Vista previa del cronograma</string>
     <string name="manual_preview_row">%1$s · %2$s (%3$s)</string>
-    <string name="manual_engine_pending">El motor de cronograma está pendiente de integración.</string>
     <string name="manual_example_button">Cargar ejemplo ficticio</string>
-    <string name="manual_example_only">La vista previa de esta compilación está disponible únicamente para el ejemplo ficticio.</string>
-    <string name="manual_example_preview">Ejemplo ficticio de depuración. Horarios simulados.</string>
+    <string name="manual_example_preview">Vista previa calculada con el ejemplo ficticio de depuración.</string>
     <string name="manual_error_form">Revisa los campos marcados para continuar.</string>
     <string name="manual_error_review">No se pudo generar una vista previa. Revisa los campos marcados o vuelve a verificar la pauta.</string>
     <string name="manual_error_required">Este campo es obligatorio.</string>

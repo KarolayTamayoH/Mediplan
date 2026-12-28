@@ -229,14 +229,6 @@ public final class ManualScheduleActivity extends Activity {
         preview.removeAllViews();
         preview.setVisibility(View.GONE);
         status.setText("");
-        if (source.previewer == null) {
-            status.setText(R.string.manual_engine_pending);
-            return;
-        }
-        if (source.example != null && !source.example.equals(pendingReview.getDraft())) {
-            status.setText(R.string.manual_example_only);
-            return;
-        }
         ManualScheduleRequest confirmed = new ManualScheduleRequest(
                 pendingReview.getDraft(), true, pendingReview.getReferenceInstant());
         SchedulePreview result = source.previewer.preview(confirmed);
@@ -254,7 +246,9 @@ public final class ManualScheduleActivity extends Activity {
             if (firstInvalid != null) firstInvalid.requestFocus();
         } else if (result instanceof SchedulePreview.Ready ready) {
             heading(preview, R.string.manual_preview_title, 22);
-            if (source.example != null) paragraph(preview, R.string.manual_example_preview);
+            if (pendingReview.getDraft().equals(source.example)) {
+                paragraph(preview, R.string.manual_example_preview);
+            }
             for (ZonedDateTime dose : ready.getDoses()) {
                 TextView entry = paragraph(preview, 0);
                 String offset = dose.getOffset().getTotalSeconds() == 0
