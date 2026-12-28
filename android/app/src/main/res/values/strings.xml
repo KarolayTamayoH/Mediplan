@@ -8,7 +8,7 @@
     <string name="manual_unit">Unidad</string>
     <string name="manual_route">Vía de administración</string>
     <string name="manual_presentation">Presentación o concentración (si corresponde)</string>
-    <string name="manual_start">Inicio (AAAA-MM-DD HH:mm)</string>
+    <string name="manual_start">Inicio (AAAA-MM-DD HH:mm, próximo minuto o posterior)</string>
     <string name="manual_zone">Zona horaria (por ejemplo, America/Lima)</string>
     <string name="manual_count">Tomas totales, incluida la primera (1–100)</string>
     <string name="manual_cadence">Tipo de pauta</string>
@@ -33,7 +33,7 @@
     <string name="manual_error_review">No se pudo generar una vista previa. Revisa los campos marcados o vuelve a verificar la pauta.</string>
     <string name="manual_error_required">Este campo es obligatorio.</string>
     <string name="manual_error_format">Revisa el formato o los valores indicados.</string>
-    <string name="manual_error_past">La hora de inicio es anterior a la referencia de esta revisión.</string>
+    <string name="manual_error_past">Elige el próximo minuto o uno posterior y vuelve a revisar la pauta.</string>
     <string name="manual_error_limit">Introduce entre 1 y 100 tomas.</string>
     <string name="manual_error_duplicates">Introduce cada hora una sola vez.</string>
     <string name="manual_error_schedule_start">Incluye la hora de inicio entre las horas explícitas.</string>

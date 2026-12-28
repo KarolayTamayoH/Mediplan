@@ -6,12 +6,20 @@ import java.time.LocalDateTime
 import java.time.LocalTime
 import java.time.ZoneId
 import java.time.ZonedDateTime
+import java.util.Collections
 
 const val MAX_MANUAL_DOSES = 100
 
 sealed interface ManualCadence {
     data class EveryHours(val hours: Int) : ManualCadence
-    data class AtLocalTimes(val times: List<LocalTime>) : ManualCadence
+    class AtLocalTimes(times: List<LocalTime>) : ManualCadence {
+        val times: List<LocalTime> = Collections.unmodifiableList(ArrayList(times))
+
+        override fun equals(other: Any?): Boolean =
+            other is AtLocalTimes && times == other.times
+
+        override fun hashCode(): Int = times.hashCode()
+    }
 }
 
 data class ManualScheduleDraft(
