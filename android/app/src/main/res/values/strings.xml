@@ -1,4 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">MediPlan</string>
+    <string name="manual_title">Registro manual</string>
+    <string name="manual_intro">Transcribe una pauta explícita, confirma sus datos y revisa los horarios.</string>
+    <string name="manual_medication">Medicamento</string>
+    <string name="manual_amount">Cantidad por toma</string>
+    <string name="manual_unit">Unidad</string>
+    <string name="manual_route">Vía de administración</string>
+    <string name="manual_presentation">Presentación o concentración (si corresponde)</string>
+    <string name="manual_start">Inicio (AAAA-MM-DD HH:mm, próximo minuto o posterior)</string>
+    <string name="manual_zone">Zona horaria (por ejemplo, America/Lima)</string>
+    <string name="manual_count">Tomas totales, incluida la primera (1–100)</string>
+    <string name="manual_cadence">Tipo de pauta</string>
+    <string-array name="manual_cadence_choices">
+        <item>Intervalo en horas</item>
+        <item>Horas del día explícitas</item>
+    </string-array>
+    <string name="manual_interval">Horas entre tomas (entero positivo)</string>
+    <string name="manual_local_times">Horas separadas por coma (HH:mm)</string>
+    <string name="manual_supported_schedules">Si la pauta es ambigua o depende de una condición, solicita aclaración profesional antes de continuar.</string>
+    <string name="manual_review_button">Revisar pauta</string>
+    <string name="manual_review_title">Verifica las indicaciones</string>
+    <string name="manual_confirm_button">Confirmar y ver cronograma</string>
+    <string name="manual_review_details">Medicamento: %1$s\nCantidad por toma: %2$s %3$s\nVía: %4$s\nPauta: %5$s\nInicio: %6$s\nZona: %7$s\nTomas totales: %8$d</string>
+    <string name="manual_review_interval">Cada %1$d h</string>
+    <string name="manual_review_presentation">Presentación o concentración: %1$s</string>
+    <string name="manual_preview_title">Vista previa del cronograma</string>
+    <string name="manual_preview_row">%1$s · %2$s (%3$s)</string>
+    <string name="manual_example_button">Cargar ejemplo ficticio</string>
+    <string name="manual_example_preview">Vista previa calculada con el ejemplo ficticio de depuración.</string>
+    <string name="manual_error_form">Revisa los campos marcados para continuar.</string>
+    <string name="manual_error_review">No se pudo generar una vista previa. Revisa los campos marcados o vuelve a verificar la pauta.</string>
+    <string name="manual_error_required">Este campo es obligatorio.</string>
+    <string name="manual_error_format">Revisa el formato o los valores indicados.</string>
+    <string name="manual_error_past">Elige el próximo minuto o uno posterior y vuelve a revisar la pauta.</string>
+    <string name="manual_error_limit">Introduce entre 1 y 100 tomas.</string>
+    <string name="manual_error_duplicates">Introduce cada hora una sola vez.</string>
+    <string name="manual_error_schedule_start">Incluye la hora de inicio entre las horas explícitas.</string>
+    <string name="manual_error_civil_time">La zona hace que esta hora sea ambigua o inexistente. Confirma una hora inequívoca.</string>
+    <string name="manual_error_date_range">El cronograma excede el rango de fechas disponible.</string>
 </resources>

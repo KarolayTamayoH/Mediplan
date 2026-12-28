@@ -52,6 +52,17 @@ class ManualScheduleEngineTest {
     }
 
     @Test
+    fun changingTheOriginalHoursCannotChangeAVerifiedPreview() {
+        val times = mutableListOf(LocalTime.of(8, 0), LocalTime.of(20, 0))
+        val cadence = ManualCadence.AtLocalTimes(times)
+        val request = request(draft.copy(cadence = cadence, doseCount = 2))
+        times[1] = LocalTime.of(22, 0)
+
+        val result = assertIs<SchedulePreview.Ready>(engine.preview(request))
+        assertEquals(listOf(LocalTime.of(8, 0), LocalTime.of(20, 0)), result.doses.map { it.toLocalTime() })
+    }
+
+    @Test
     fun elapsedIntervalsRemainExactAcrossClockChanges() {
         val result = assertIs<SchedulePreview.Ready>(engine.preview(
             request(draft.copy(
