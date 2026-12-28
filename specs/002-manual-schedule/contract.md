@@ -13,4 +13,8 @@ La UI envía un borrador completo y un snapshot de referencia temporal explícit
 
 El mismo borrador confirmado y la misma referencia producen el mismo resultado. El motor calcula intervalos a partir de instantes y horarios explícitos a partir de calendario local. Las horas locales ambiguas o inexistentes se bloquean antes de emitir una vista previa. Los duplicados de una lista de horas se rechazan y se indica que la persona debe verificar la pauta. El motor no infiere horarios, dosis, zonas ni límites.
 
-**Antes de congelar el contrato**, H00 debe ratificar las variantes de pauta, la semántica del límite y un máximo de ocurrencias para acotar recursos. Definir también el tratamiento del inicio pasado. Hasta ratificarlo, el fixture de inicio pasado se mantiene como caso bloqueante propuesto. Las personas responsables de motor y UI consumen el mismo contrato aprobado y prueban mediante fixtures sintéticos.
+## Límites del primer incremento
+
+El total permitido es de 1 a 100 tomas, incluida la primera. El inicio se compara con el instante explícito capturado al comenzar la revisión y se acepta si coincide con esa referencia o es posterior. Esa referencia se conserva para la vista previa de la misma revisión. Una edición invalida la confirmación. Los horarios repetidos de la lista se rechazan incluso si el límite se alcanzaría antes de utilizarlos. Los horarios civiles ambiguos o inexistentes bloquean toda la vista previa cuando hagan parte del resultado solicitado. Los intervalos se calculan por tiempo transcurrido desde un inicio inequívoco.
+
+El contrato Kotlin vive en `android/core/domain/src/main/kotlin/pe/mediplan/domain/schedule/ManualScheduleContract.kt`. La UI debe reportar errores de formato al convertir su entrada antes de entregar tipos al motor. El dominio verifica de nuevo sus entradas tipadas. La implementación se limita a la vista previa en memoria y se valida con datos ficticios.
