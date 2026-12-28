@@ -45,3 +45,6 @@ jobs:
       - name: Build and verify
         working-directory: android
         run: ./gradlew --no-daemon :app:assembleDebug :app:lintDebug :core:domain:check
+      - name: Compile the optional alarm spike
+        working-directory: android
+        run: ./gradlew --no-daemon -PwithAlarmSpike=true :alarm-spike:assembleDebug
