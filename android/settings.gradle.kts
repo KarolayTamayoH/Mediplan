@@ -16,3 +16,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "MediPlan"
 include(":app", ":core:domain")
+
+if (providers.gradleProperty("withAlarmSpike").orNull == "true") {
+    include(":alarm-spike")
+}
